@@ -1,4 +1,5 @@
 import express from "express";
+import "./winstone.js";
 import route from "../routes/index.js";
 const appMiddleware = express();
 
